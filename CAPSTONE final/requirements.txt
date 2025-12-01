@@ -1,0 +1,17 @@
+streamlit==1.41.1
+plotly==5.24.1
+pandas==2.2.3
+transformers==4.47.1
+torch==2.5.1
+torchvision==0.20.1
+scikit-learn==1.6.1
+rake-nltk==1.0.6
+textstat==0.7.4
+yake==0.4.8
+PyMuPDF==1.25.2
+requests==2.32.3
+tqdm==4.67.1
+wordcloud==1.9.4
+matplotlib==3.10.0
+joblib==1.4.2
+sentencepiece==0.2.0
